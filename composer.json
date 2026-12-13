@@ -3,7 +3,7 @@
     "type": "phpbb-extension",
     "description": "Adds outbound links in the navbar",
     "homepage": "https://www.insecte.org/ext/readme.txt",
-    "version": "2.3.0",
+    "version": "2.3.0-rc.1",
     "time": "2026-12-13",
     "license": "GPL-2.0-only",
     "authors": [
